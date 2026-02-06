@@ -8,4 +8,18 @@ declare module "next-auth" {
       role: Roles;
     };
   }
+
+  interface User {
+    id: string;
+    email: string;
+    role: Roles;
+  }
+}
+
+declare module "next-auth/jwt" {
+  interface JWT {
+    id: string;
+    email: string;
+    role: Roles;
+  }
 }
